@@ -2,7 +2,7 @@
 
 ![AI color palette example](./assets/no-ai-color-palette.png)
 
-Avoid color palettes that have become recognizable defaults in AI-generated interfaces. The current list contains cream colors, `#4F46E5` indigo, and `#00FF00` neon green.
+Color palettes that have become recognizable defaults in AI-generated interfaces. The current list contains cream colors, `#4F46E5` indigo, and `#00FF00` neon green.
 
 ## How it works
 

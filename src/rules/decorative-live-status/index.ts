@@ -99,7 +99,7 @@ function fileReferences(files: Files): Reference[] {
 export default defineRule({
   id: "no-decorative-live-status",
   title: "Decorative live status",
-  description: "Avoid decorative live or online signals and green status dots unless they communicate real application status.",
+  description: "Decorative live or online signals and green status dots that do not communicate real application status.",
   async match(context) {
     let references: Reference[];
 

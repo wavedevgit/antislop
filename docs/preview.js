@@ -6,7 +6,7 @@ const examples = {
     'no-ai-color-palette': `<div class="swatches"><span class="cream">Cream<small>#F4EADB</small></span><span class="indigo">Indigo<small>#4F46E5</small></span><span class="lime">Neon green<small>#00FF00</small></span></div>`,
     'no-alignment-problems': `<div class="misaligned"><article class="card"><p>Longer testimonial copy wraps onto another line.</p><strong>Ava</strong></article><article class="card"><p>Short copy.</p><strong>Ben</strong></article><article class="card"><p>Short copy.</p><strong>Cam</strong></article></div>`,
     'no-aurora-backgrounds': `<section class="aurora"><h2>Build something bright</h2></section>`,
-    'no-buzzwords': `<div><h2>A seamless, game-changing experience.</h2><p>Blazing-fast workflows made with love.</p></div>`,
+    'no-buzzwords': `<div><h2>A seamless, game-changing experience.</h2><p>Fast workflows made with love.</p></div>`,
     'no-cramped-header-spacing': `<div class="cramped"><nav><strong>Brand</strong><span>About&nbsp;&nbsp;&nbsp; Work</span></nav><h2>A heading touches the navbar</h2></div>`,
     'no-decorative-live-status': `<span class="live"><i></i> Community online</span>`,
     'no-decorative-monospace': `<code class="status-code">SYSTEM STATUS: ALL SERVICES OPERATIONAL</code>`,

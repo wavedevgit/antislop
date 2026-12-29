@@ -2,12 +2,6 @@
 
 Requires Node.js 22.12 or newer.
 
-## Install the agent skill
-
-```bash
-npx skills add wavedevgit/antislop --skill antislop-design
-```
-
 ## Find a browser
 
 ```bash

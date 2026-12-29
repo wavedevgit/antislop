@@ -68,16 +68,6 @@ Rules live in `src/rules/` and are registered in `src/rules/index.ts`.
 
 See the [rule documentation](docs/rules/README.md) for examples, detection details, and scan support.
 
-## Agent skill
-
-The repository includes an [`antislop-design`](skills/SKILL.md) skill for agents building websites. It gathers the palette, typography, and theme requirements before implementation, embeds the rule guidance, and requires a final AntiSlop scan.
-
-Install it for any supported coding agent:
-
-```sh
-npx skills add wavedevgit/antislop --skill antislop-design
-```
-
 ## Development
 
 ```sh

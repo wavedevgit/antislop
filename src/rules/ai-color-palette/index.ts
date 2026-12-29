@@ -131,7 +131,7 @@ function sourceAiColors(files: Files): number {
 export default defineRule({
   id: "no-ai-color-palette",
   title: "AI color palette",
-  description: "Avoid color palettes that have become recognizable defaults in AI-generated interfaces.",
+  description: "Color palettes that have become recognizable defaults in AI-generated interfaces.",
   async match(context) {
     const result = context.type === "puppeteer"
       ? await context.page.$$eval("*", (elements, palettes) => elements.flatMap((element) => {

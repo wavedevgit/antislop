@@ -2,7 +2,7 @@
 
 ![Buzzwords example](./assets/no-buzzwords.png)
 
-Avoid clichéd marketing copy such as “made with love,” “seamless,” “blazing,” “next-generation,” and “game-changing.”
+Clichéd marketing copy such as “made with love,” “seamless,” “next-generation,” and “game-changing.”
 
 ## How it works
 
